@@ -52,6 +52,8 @@
 | React Hook Form | Formularios performaticos |
 | Zod | Validacao compartilhavel front/back |
 | `@hookform/resolvers` | Integracao React Hook Form + Zod |
+| `react-phone-number-input` 3 | Campo de telefone com mascara (`PhoneField`, `src/components/ui/phone-field.tsx`), na variante `/min` com rotulos em pt-BR |
+| `qrcode.react` 4 | QR code do 2FA e da conexao de canal WhatsApp por QR |
 | `read-excel-file` (`9.3.14`, versao fixada) | Leitura de `.xlsx` na importacao de clientes (bloco I), so no navegador e em import dinamico (`read-excel-file/browser`); descompacta e le o XML num Web Worker. Unica biblioteca de planilha do projeto |
 | `frimousse` (`0.4.0`, versao fixada) | Seletor de emoji do atendimento (bloco X, X3), componentes sem estilo da Liveblocks (MIT, sem dependencias; `react` como peer). Carregado so na primeira abertura do painel (`React.lazy`); os dados vem de `/emojibase`, nunca de CDN |
 | `emojibase-data` (`18.0.0`, versao fixada, **dev**) | Dados de emoji (MIT). So alimenta `scripts/sync-emojibase.mjs`, que copia `pt/data.json` e `pt/messages.json` para `public/emojibase/`; os arquivos copiados sao versionados. Traz `emojibase` (peer, tambem dev) |
@@ -69,8 +71,17 @@
 | postgres.js 4 | Driver Postgres |
 | Postgres 16 | Banco proprio da aplicacao |
 | dotenv | Carregamento de `.env.local` em desenvolvimento |
+| pg-boss 12 | Jobs em segundo plano, com a fila no proprio Postgres (`src/jobs/`; ver `tech/20-jobs.md`) |
 
-Tabelas, graficos, datas e e-mail sao opcionais: veja `docs/context/receitas.md`.
+### Servicos externos
+
+| Ferramenta | Uso |
+|------------|-----|
+| Nodemailer | Provedor de e-mail `smtp` (`src/lib/email/providers/smtp.ts`); ver `tech/19-email.md` |
+| Resend | Provedor de e-mail `resend` (`src/lib/email/providers/resend.ts`) |
+| Stripe | Modulo opcional de pagamento (`src/lib/payments/providers/stripe/`); ver `tech/24-billing-cobranca.md` |
+
+Tabelas, graficos e datas sao opcionais: veja `docs/context/receitas.md`.
 
 ### Operação e LGPD
 

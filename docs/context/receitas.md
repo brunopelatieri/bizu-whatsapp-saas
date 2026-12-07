@@ -87,7 +87,6 @@ O template não instala o que nem todo projeto usa. Quando precisar:
 | Tabelas ricas | `@tanstack/react-table` | Junto com o componente `table` do shadcn/ui |
 | Gráficos | `recharts` | Use os tokens `chart-1` a `chart-5` |
 | Datas | `date-fns` | Formate em pt-BR |
-| E-mail | `nodemailer` | Só em `src/api/`, com SMTP em variáveis de runtime |
 
 ## Criar uma página pública
 
